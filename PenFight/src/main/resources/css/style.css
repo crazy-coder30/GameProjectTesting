@@ -1,0 +1,269 @@
+/* PenFight stylesheet: wooden tabletop with arcade colours */
+
+.menu-root {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #4a2e17, #2a180a);
+}
+
+.match-root {
+    -fx-background-color: #2a180a;
+}
+
+.wood-panel {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #d9a863, #b9814a);
+    -fx-background-radius: 26;
+    -fx-border-color: #5e3a1c;
+    -fx-border-width: 10;
+    -fx-border-radius: 26;
+    -fx-padding: 28;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 24, 0.2, 0, 10);
+}
+
+.inner-panel {
+    -fx-background-color: rgba(255, 244, 214, 0.35);
+    -fx-background-radius: 16;
+    -fx-padding: 18;
+}
+
+.title {
+    -fx-font-size: 60px;
+    -fx-font-weight: 900;
+    -fx-text-fill: linear-gradient(from 0% 0% to 0% 100%, #fff1a8, #ff9a2e);
+    -fx-effect: dropshadow(three-pass-box, #3b1d06, 0, 0, 5, 6);
+}
+
+.subtitle {
+    -fx-font-size: 16px;
+    -fx-font-style: italic;
+    -fx-text-fill: #3b2208;
+    -fx-padding: 0 0 14 0;
+}
+
+.heading {
+    -fx-font-size: 38px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #fff3c4;
+    -fx-effect: dropshadow(three-pass-box, #3b1d06, 0, 0, 3, 3);
+}
+
+.subheading {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3b2208;
+}
+
+.info-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #2f1c07;
+}
+
+.controls-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f3e3c0;
+}
+
+.wood-panel .controls-label,
+.inner-panel .controls-label {
+    -fx-text-fill: #4a2a0b;
+}
+
+.arcade-button {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #fff6d6;
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #ff8a3d, #d9531e);
+    -fx-background-radius: 14;
+    -fx-border-color: #7a2b0c;
+    -fx-border-width: 3;
+    -fx-border-radius: 14;
+    -fx-min-width: 220;
+    -fx-padding: 10 24 10 24;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 6, 0, 0, 3);
+}
+
+.arcade-button:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #ffa45c, #f0652a);
+}
+
+.arcade-button:pressed {
+    -fx-translate-y: 2;
+}
+
+.arcade-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.small-button {
+    -fx-font-size: 14px;
+    -fx-min-width: 100;
+    -fx-padding: 6 14 6 14;
+}
+
+.hud-bar {
+    -fx-background-color: #3b2412;
+    -fx-padding: 8 14 8 14;
+    -fx-border-color: #5e3a1c;
+    -fx-border-width: 0 0 3 0;
+}
+
+.hud-name {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #fff3c4;
+}
+
+.hud-score {
+    -fx-font-size: 46px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #ffd54a;
+}
+
+.hud-timer {
+    -fx-font-size: 46px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #ffffff;
+}
+
+.timer-warning {
+    -fx-text-fill: #ff5a4d;
+}
+
+.hud-caption {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d9b98a;
+}
+
+.headline-win {
+    -fx-font-size: 60px;
+    -fx-font-weight: 900;
+    -fx-text-fill: linear-gradient(from 0% 0% to 0% 100%, #fff1a8, #ff9a2e);
+    -fx-effect: dropshadow(three-pass-box, #3b1d06, 0, 0, 5, 6);
+}
+
+.headline-draw {
+    -fx-font-size: 64px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #e8f0ff;
+    -fx-effect: dropshadow(three-pass-box, #1d2a3b, 0, 0, 5, 6);
+}
+
+.winner-name {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f1c07;
+}
+
+.swatch {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-border-width: 3;
+    -fx-border-radius: 22;
+    -fx-background-radius: 22;
+    -fx-padding: 3;
+    -fx-cursor: hand;
+}
+
+.swatch:selected {
+    -fx-border-color: #ffffff;
+    -fx-background-color: rgba(0, 0, 0, 0.25);
+}
+
+.swatch:disabled {
+    -fx-opacity: 0.25;
+}
+
+.text-field {
+    -fx-font-size: 18px;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #5e3a1c;
+    -fx-border-width: 2;
+}
+
+.check-box {
+    -fx-font-size: 20px;
+    -fx-text-fill: #2f1c07;
+}
+
+.combo-box {
+    -fx-font-size: 18px;
+    -fx-min-width: 200;
+}
+
+/* ---------- turn panel (turn-based mouse play) ---------- */
+
+.turn-panel {
+    -fx-background-color: #46301b;
+    -fx-border-color: #5e3a1c;
+    -fx-border-width: 0 0 3 0;
+}
+
+.turn-title {
+    -fx-font-size: 30px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #fff3c4;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.7), 0, 0, 2, 2);
+    -fx-min-width: 330;
+}
+
+.turn-number {
+    -fx-font-size: 40px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #ffffff;
+    -fx-min-width: 56;
+    -fx-alignment: center;
+}
+
+.turn-info {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f3e3c0;
+}
+
+.instruction-label {
+    -fx-font-size: 14px;
+    -fx-font-style: italic;
+    -fx-text-fill: #ffe9b0;
+}
+
+.message-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff9a6a;
+}
+
+.progress-bar > .track {
+    -fx-background-color: rgba(0, 0, 0, 0.45);
+    -fx-background-radius: 8;
+    -fx-background-insets: 0;
+}
+
+.progress-bar > .bar {
+    -fx-background-color: -fx-accent;
+    -fx-background-radius: 8;
+    -fx-background-insets: 0;
+    -fx-padding: 5;
+}
+
+.player-box {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-width: 3;
+    -fx-border-color: transparent;
+}
+
+.player-box.active-player {
+    -fx-border-color: #ffd54a;
+    -fx-background-color: rgba(255, 213, 74, 0.14);
+    -fx-effect: dropshadow(gaussian, rgba(255, 213, 74, 0.55), 14, 0.3, 0, 0);
+}
+
+.hud-score {
+    -fx-font-size: 34px;
+}
+
+.hud-timer {
+    -fx-font-size: 34px;
+}
